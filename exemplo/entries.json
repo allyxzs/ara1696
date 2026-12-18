@@ -1,0 +1,34 @@
+[
+  {
+    "date": "2026-12-10",
+    "title": "Buffer titration",
+    "observation": "pH drifted after 20 min",
+    "result": "7.42 ± 0.03",
+    "next_step": "Repeat with fresh buffer",
+    "due": "2026-12-16"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Crystal growth",
+    "observation": "Needles formed at 4 °C",
+    "result": "Yield 61%",
+    "next_step": "Photograph and weigh",
+    "due": "2026-12-20"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Sensor calibration",
+    "observation": "Offset stable across runs",
+    "result": "+0.8 units",
+    "next_step": "",
+    "due": "2026-12-15"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Culture check",
+    "observation": "No contamination seen",
+    "result": "OD600 0.84",
+    "next_step": "Freeze aliquots",
+    "due": "2026-12-19"
+  }
+]
